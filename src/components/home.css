@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&family=Pinyon+Script&display=swap");
+
+.home {
+  --navy: #0f2b66;
+  --blue: #2c57b2;
+  --text: #14234a;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  /* extra top space so the fixed navbar (64px) never covers the content */
+  padding: calc(64px + clamp(1.5rem, 4vw, 3rem)) clamp(1.5rem, 5vw, 4rem) clamp(1.5rem, 5vw, 4rem);
+  font-family: "Poppins", system-ui, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, #eaf1fd 0%, #c7d9fa 100%);
+}
+
+.h-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.h-spark { position: absolute; color: var(--blue); line-height: 1; }
+.h1 { top: 18%; left: 46%; font-size: 2.4rem; }
+.h2 { bottom: 22%; right: 6%; font-size: 1.4rem; }
+
+.h-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+/* text side */
+.h-text { flex: 1 1 50%; max-width: 560px; }
+.h-title {
+  margin: 0;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--navy);
+}
+.h-line { display: block; width: 5rem; height: 3px; margin: 0.9rem 0 1.6rem; background: var(--navy); border-radius: 2px; }
+.h-para { margin: 0 0 1.6rem; font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 1.75; max-width: 52ch; }
+
+.h-tag {
+  margin: 0;
+  font-family: "Pinyon Script", cursive;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: var(--blue);
+  transform: rotate(-3deg);
+  transform-origin: left center;
+}
+
+/* photo side */
+.h-photo-wrap { position: relative; flex: 0 0 auto; }
+.h-photo {
+  position: relative;
+  overflow: hidden;
+  width: clamp(220px, 28vw, 340px);
+  aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 1.2rem 1.2rem;
+  border: 0.45rem solid #fff;
+  background: linear-gradient(160deg, #3b68c8, var(--navy));
+  box-shadow: 0 1.2rem 2.4rem rgba(15, 43, 102, 0.3);
+}
+.h-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.h-initial { position: absolute; inset: 0; display: grid; place-items: center; font-size: 6rem; font-weight: 800; color: #fff; opacity: 0.85; }
+.h-heart { position: absolute; top: -0.6rem; left: -1.4rem; width: 2.4rem; height: 2.4rem; transform: rotate(-12deg); }
+
+/* mobile */
+@media (max-width: 780px) {
+  .h-inner { flex-direction: column-reverse; }
+  .h-text { max-width: none; }
+  .h-photo { width: min(70vw, 280px); }
+}
