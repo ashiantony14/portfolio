@@ -1,31 +1,15 @@
 import React from "react";
 import "./front.css";
+import bg from "../assets/background.png"; // put your background image in the same folder, named bg.jpg
 
 const contacts = [
   { icon: "in", label: "Ashika", cls: "li" },
   { icon: "✉", label: "ashi@gmail.com", cls: "mail" },
-  { icon: "📞", label: "+91 8489xxxxx ", cls: "phone" },
+  { icon: "📞", label: "+91 8489xxxxx", cls: "phone" },
 ];
-
 export default function Front() {
   return (
-    <section className="front">
-      {/* decorative blobs */}
-      <svg className="blob blob-tr" viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 0 H300 V120 C250 150 210 90 170 80 C120 68 90 40 0 0 Z" />
-      </svg>
-      <svg className="blob blob-bl" viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 40 C60 0 120 20 170 60 C230 110 320 110 400 140 H0 Z" />
-      </svg>
-      <svg className="blob blob-br" viewBox="0 0 160 80" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M160 0 C120 10 90 40 60 80 H160 Z" />
-      </svg>
-
-      {/* sparkles */}
-      <span className="spark s1">✦</span>
-      <span className="spark s2">✦</span>
-      <span className="spark s3">✦</span>
-
+    <section className="hero" style={{ backgroundImage: `url(${bg})` }}>
       <header className="front-top">
         <div className="role">
           <span>Student</span>
@@ -37,9 +21,9 @@ export default function Front() {
       </header>
 
       <div className="title-wrap">
-        <h1 className="title">portfolio</h1>
-        <span className="signature">Ashika</span>
-        <span className="heart" aria-hidden="true">♡</span>
+        <h1 className="title">Portfolio</h1>
+        
+        
       </div>
 
       <ul className="contacts">
